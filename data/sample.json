@@ -1,0 +1,12 @@
+{
+  "settlement": "2026-12-07",
+  "curve": [["0.25","0.0640"],["1","0.0655"],["3","0.0670"],["5","0.0685"],["10","0.0705"]],
+  "bonds": [
+    {"isin":"SAMPLE-SEMI-30360","issue":"2024-03-15","maturity":"2031-03-15","coupon":"0.0750","frequency":2,"daycount":"30/360","clean_price":"101.25"},
+    {"isin":"SAMPLE-ANNUAL-ICMA","issue":"2025-07-10","maturity":"2030-01-31","coupon":"0.0820","frequency":1,"daycount":"ACT/ACT-ICMA","clean_price":"99.40"},
+    {"isin":"SAMPLE-QTR-A365","issue":"2026-01-20","maturity":"2029-01-20","coupon":"0.0900","frequency":4,"daycount":"ACT/365F","business_day":"modified_following","clean_price":"100.80"},
+    {"isin":"SAMPLE-ZERO","issue":"2025-12-01","maturity":"2028-12-01","coupon":"0","frequency":2,"daycount":"30E/360","clean_price":"87.10"},
+    {"isin":"SAMPLE-MATURED","issue":"2020-01-01","maturity":"2025-01-01","coupon":"0.07","frequency":2,"daycount":"30/360","clean_price":"100"}
+  ],
+  "demand": [["98","1250"],["99","1180"],["100","1100"],["101","1045"],["102","980"]]
+}
