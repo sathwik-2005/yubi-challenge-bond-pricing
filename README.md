@@ -31,7 +31,7 @@ Price your own file: `PYTHONPATH=src python3 -m bondengine.cli path/to/portfolio
 
 ## Verification
 
-- `make test`: unit, edge-case and invariant tests (needs `pip install -r requirements-dev.txt`)
+- `make test`: unit, edge-case and invariant tests (Python standard library only)
 - `make parity`: cross-check against QuantLib (needs `pip install -r requirements-parity.txt`)
 - `make bench`: latency and throughput
 
